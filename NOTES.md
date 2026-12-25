@@ -1,7 +1,7 @@
-## Overdrive ’89 1.1.2
+Overdrive ’89 1.1.3
 
-- First release. Eight tracks, six cars, automatic or manual gears, and Arcade, Championship, Time Trial and challenges.
-- Tilt or touch steering, Bluetooth controllers, haptics for kerbs, crashes and the rev limiter.
-- Ghost runs, paint jobs, records and races that resume where you left them.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Overdrive ’89 follows your phone's language, or pick one in Settings > Language.
 
-Download and details: https://torusapps.com/overdrive-89/
+Nothing else has changed. Install over your current Overdrive ’89 to keep everything.
